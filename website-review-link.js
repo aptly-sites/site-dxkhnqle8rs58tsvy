@@ -119,7 +119,7 @@
     }
   ]
 };
- const privacy=document.createElement('meta');privacy.name='referrer';privacy.content='no-referrer';document.head.append(privacy);
+ const privacy=document.createElement('meta');privacy.name='referrer';privacy.content='strict-origin';document.head.append(privacy);
  const make=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e};
  const button=(text,fn)=>{const e=make('button',text);e.type='button';e.addEventListener('click',fn);return e};
  function setOpen(open){panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));document.documentElement.classList.toggle('aptly-private-review-open',open);if(open){close.focus({preventScroll:true});if(!state&&!busy)void load()}else toggle.focus({preventScroll:true})}
