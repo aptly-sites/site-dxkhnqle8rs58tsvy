@@ -22,3 +22,27 @@
 @media(max-width:700px) { .market-home-section { padding-inline:7%; } .market-home-section h2 { font-size:41px; } }
 
 .market-home-section > h2, .market-home-section > .eyebrow, .market-home-section > .al-cities { margin-inline: auto; }
+
+.city-rental-alternatives {
+  grid-column: 1 / -1;
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  min-width: 0;
+}
+.city-rental-alternatives h3 { margin: 0; }
+.city-rental-alternatives-map {
+  width: 100%;
+  height: clamp(275px, 48vw, 420px);
+  border: 1px solid #152c4f26;
+  border-radius: 20px;
+  background: #e8eef0;
+  overflow: hidden;
+  z-index: 0;
+}
+.city-rental-alternatives .city-button {
+  max-width: 100%;
+  white-space: normal;
+}
+.city-rental-map-message { margin: 0; }
+.city-rental-map-message:empty { display: none; }

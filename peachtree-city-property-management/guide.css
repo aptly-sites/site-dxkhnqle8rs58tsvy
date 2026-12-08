@@ -1,0 +1,184 @@
+.pc-hero {
+  padding-block: clamp(0px, calc(112px - 7vw), 96px) 30px;
+}
+
+.pc-hero-postcard {
+  display: block;
+  width: 100%;
+  height: auto;
+  --pc-edge-fade: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+  --pc-paper-fade: linear-gradient(to bottom, transparent, #000 9%, #000 84%, transparent);
+  -webkit-mask-image: var(--pc-edge-fade), var(--pc-paper-fade);
+  -webkit-mask-composite: source-in;
+  mask-image: var(--pc-edge-fade), var(--pc-paper-fade);
+  mask-composite: intersect;
+}
+
+.pc-hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 32px;
+  width: min(90%, 1080px);
+  margin: 12px auto 0;
+}
+
+.pc-hero-content h1 {
+  font: 500 clamp(30px, 3.4vw, 52px)/1.08 Georgia, serif;
+  letter-spacing: -.04em;
+  margin: 10px 0;
+}
+
+.pc-hero-content p {
+  max-width: 60ch;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.pc-hero-content .city-back {
+  font-size: .9rem;
+  margin-bottom: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pc-hero-content .city-actions {
+  flex: none;
+  gap: 8px;
+  margin: 0;
+}
+
+.pc-hero-content .city-button-light {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.pc-hero-content a:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .pc-hero-content { flex-direction: column; align-items: stretch; }
+}
+
+.peachtree-guide #local-rentals { background: #eef3f5; }
+
+.pc-rental-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 14px;
+  max-width: 750px;
+  margin: 24px 0 30px;
+}
+
+.pc-rental-search label {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+  font-weight: 800;
+}
+
+.pc-rental-search :is(select, input:not([type=hidden]), button) {
+  width: 100%;
+  height: 52px;
+  min-width: 0;
+  margin: 0;
+  font: inherit;
+}
+
+.pc-rental-search :is(select, input:not([type=hidden])) {
+  color: var(--ink);
+  background: white;
+  border: 1px solid #8999ac;
+  border-radius: 10px;
+  padding: 0 10px;
+}
+
+.pc-rental-search .city-button { min-height: 52px; justify-content: center; }
+.pc-rental-search :is(select, input, button):focus-visible {
+  outline: 2px solid #2b5d9b;
+  outline-offset: 2px;
+}
+
+.pc-inline-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 16px 0;
+}
+
+.pc-inline-links a:not(.city-button),
+.pc-source a,
+.pc-credits a,
+.pc-editorial figcaption a,
+.peachtree-guide .school-footer a:not(.school-credit) { text-decoration: underline; text-underline-offset: 3px; }
+
+.pc-editorial {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 2rem;
+}
+
+.pc-editorial figure { margin: 16px 0 0; }
+.pc-editorial img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.pc-editorial figcaption { margin-top: 8px; font-size: .85rem; }
+
+.pc-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0 24px;
+}
+
+.pc-stats div { padding: 16px; background: #edf2f4; border-radius: 14px; }
+.pc-stats dt { font-size: .9rem; font-weight: 700; }
+.pc-stats dd {
+  margin: 5px 0 0;
+  font: 500 clamp(22px, 4vw, 35px)/1.1 Georgia, serif;
+}
+
+.peachtree-guide .pc-source { font-size: .9rem; color: #44566d; }
+.peachtree-guide .guide-transport-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.peachtree-guide .guide-place-body .eyebrow { margin: 12px 0 5px; }
+
+.peachtree-guide .guide-dining .guide-place-with-photo {
+  --dining-photo-height: 190px;
+  position: relative;
+  padding: 0;
+  background: #fffdf7;
+}
+
+.guide-dining-photo {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: var(--dining-photo-height);
+  object-fit: cover;
+  object-position: center 44%;
+  mask-image: linear-gradient(to bottom, #000 40%, transparent 95%);
+  pointer-events: none;
+}
+
+.peachtree-guide .guide-dining .guide-place-with-photo .guide-place-body {
+  position: relative;
+  padding: calc(var(--dining-photo-height) - 20px) 22px 22px;
+}
+
+.peachtree-guide .guide-directory h1 { font: 500 clamp(42px, 6vw, 76px)/1.07 Georgia, serif; margin: 20px 0 0; }
+.peachtree-guide .pc-credits h2 { font-size: 1.4rem; margin: 0 0 12px; }
+.peachtree-guide .pc-credits ul { padding-left: 20px; line-height: 1.7; }
+.peachtree-guide .school-footer { gap: 12px; flex-wrap: wrap; }
+.peachtree-guide #nearby-schools .school-board-field[hidden] { display: none; }
+.peachtree-guide #nearby-schools .listing-board-trigger { height: 50px; }
+
+@media (max-width: 760px) {
+  .pc-rental-search,
+  .pc-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pc-rental-search button { grid-column: 1 / -1; }
+  .pc-editorial,
+  .peachtree-guide .guide-transport-grid { grid-template-columns: 1fr; }
+}

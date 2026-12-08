@@ -4,7 +4,7 @@ import { EMAIL, UserError, escapeHtml, length } from './http.js';
 
 const PROPERTY_TYPES = new Set(['Single Family Home', 'Condo', 'Townhouse', 'Apartment or Studio', 'Duplex', 'Triplex', 'Building Complex', 'Other']);
 const GOALS = new Set(["Understand my home's rental value", 'Get my home ready to rent', 'Find a new property manager', 'Lease my vacant home', 'Discuss ongoing management']);
-const CITIES = new Set(['Atlanta', 'Stockbridge', 'McDonough', 'Fayetteville', 'Lithonia', 'Montgomery', 'Prattville']);
+const CITIES = new Set(['Atlanta', 'Stockbridge', 'McDonough', 'Fayetteville', 'Lithonia', 'Peachtree City', 'Montgomery', 'Prattville']);
 const CALCULATORS = { 'rent-vs-sell': 'Rent vs. Sell', 'management-fee-roi': 'Management Fee ROI', 'eviction-cost': 'Eviction Cost', 'rent-reduction': 'Rent Reduction' };
 // Python: {str(n/2) for n in range(1,17)} | {str(n) for n in range(1,9)}  ->  0.5, 1.0 ... 8.0 and 1 ... 8
 const BATHROOMS = new Set([
@@ -49,7 +49,7 @@ export function validate(raw) {
   }
   if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') throw new UserError('Please reload this page.');
   const route = parsed.pathname.replace(/\/+$/, '');
-  if (CITIES.has(lead.city) && route === `/${lead.city.toLowerCase()}-property-management`) {
+  if (CITIES.has(lead.city) && route === `/${lead.city.toLowerCase().replaceAll(' ', '-')}-property-management`) {
     lead.formSource = `${lead.city} City Owner Lead Form`;
     lead.calculatorType = '';
     lead.calculatorSummary = '';

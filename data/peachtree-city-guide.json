@@ -1,0 +1,250 @@
+{
+  "reviewedAt": "2026-12-08",
+  "city": {
+    "name": "Peachtree City",
+    "state": "GA",
+    "county": "Fayette",
+    "geoid": "1359724",
+    "center": [
+      33.391887,
+      -84.570656
+    ],
+    "centerSource": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_gaz_place_13.txt"
+  },
+  "scope": {
+    "template": "Existing combined Fayetteville/Georgia city guide; existing route retained.",
+    "route": "/peachtree-city-property-management/",
+    "dining": "/peachtree-city-property-management/dining/",
+    "canonical": "https://www.all3realty.com/peachtree-city-property-management/",
+    "publication": "Local preview only. Main route retains its existing sitemap entry and preview noindex; dining subpage follows the existing Georgia city directory.",
+    "inquiry": "Existing /api/owner-lead, Georgia market, Peachtree City City Owner Lead Form.",
+    "rentals": "Existing /api/listings; published Georgia listings matched on the normalized exact city field.",
+    "reviews": "Existing components/review-wall.html approved All 3 Realty Google excerpts, scoped across markets.",
+    "photoRights": "Creative Commons reuse for city images below. Restaurant photos are for the local preview. Publication permission is unconfirmed."
+  },
+  "metrics": {
+    "census": {
+      "source": "https://www.census.gov/quickfacts/fact/table/peachtreecitycitygeorgia/INT100224",
+      "populationCount2020": 38244,
+      "acsPeriod": "2020–2024 5-year, incorporated city",
+      "medianGrossRentUsd": 2086,
+      "medianOwnerOccupiedValueUsd": 482500,
+      "ownerOccupiedSharePercent": 72.1,
+      "renterOccupiedSharePercent": 27.9,
+      "renterShareMethod": "100 minus owner percentage, which is based on occupied units.",
+      "households": 15461,
+      "medianHouseholdIncome2024Usd": 113987,
+      "meanTravelTimeToWorkAge16PlusMinutes": 28.6,
+      "bachelorsOrHigherAge25PlusPercent": 61.6
+    },
+    "askingRent": {
+      "source": "https://www.zillow.com/rental-manager/market-trends/peachtree-city-ga/",
+      "asOf": "2026-10-29",
+      "allHomeTypesAverageUsd": 2800,
+      "annualChangeUsd": 0,
+      "apartmentAveragesByBedroomsUsd": {
+        "1": 1600,
+        "2": 2288,
+        "3": 2300,
+        "4": 3450
+      },
+      "sampleSizeByBedroom": "Not provided in snapshot."
+    },
+    "homeValues": {
+      "source": "https://www.zillow.com/home-values/130851/peachtree-city-ga/",
+      "method": "Zillow Home Value Index, typical value",
+      "asOf": "2026-08",
+      "usd": 568740,
+      "annualChangePercent": 0.0
+    },
+    "climate": {
+      "source": "https://www.ncei.noaa.gov/access/services/data/v1?dataTypes=MLY-TMAX-NORMAL%2CMLY-TMIN-NORMAL%2CMLY-TAVG-NORMAL%2CMLY-PRCP-NORMAL&dataset=normals-monthly-1991-2020&format=pdf&stations=USW00013874",
+      "station": "USW00013874 Atlanta Hartsfield International Airport",
+      "period": "1991–2020",
+      "annualPrecipitationInches": 50.43,
+      "monthlyLowHighFAndPrecipInches": {
+        "January": [
+          35.6,
+          54.0,
+          4.59
+        ],
+        "April": [
+          52.5,
+          73.8,
+          3.81
+        ],
+        "July": [
+          71.8,
+          90.1,
+          4.75
+        ],
+        "October": [
+          54.9,
+          74.4,
+          3.28
+        ]
+      }
+    }
+  },
+  "schools": {
+    "primary": "Existing licensed GreatSchools integration via /api/schools/peachtree-city.",
+    "fallback": "NCES EDGE 2024–25 public school locations within five straight-line miles, distance from the Census internal point. Grade bands use directory school designations.",
+    "directory": "https://catalog.data.gov/dataset/public-school-locations-2024-25",
+    "agencyEndpoint": "https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0/query",
+    "boundaryCheck": "https://www.fcboe.org/schools/school-boundary-maps"
+  },
+  "localSources": {
+    "cityPlanning": "https://peachtree-city.org/DocumentCenter/View/19787/2022-Comprehensive-Plan-",
+    "cityHistory": "https://peachtree-city.org/1351/Historical-Plans",
+    "paths": "https://www.peachtree-city.org/1187/Shared-Use-Path-System",
+    "roadNetwork": "https://www.peachtree-city.org/64/Transportation",
+    "trafficProjects": "https://peachtree-city.org/1719/Transportation-Plans",
+    "eligibleRideProgram": "https://fayss.org/transportation/"
+  },
+  "activities": [
+    {
+      "name": "Drake Field and Lake Peachtree",
+      "url": "https://peachtree-city.org/1329/Drake-Field",
+      "photo": "lake-peachtree.jpg"
+    },
+    {
+      "name": "Peachtree City shared-use paths",
+      "url": "https://www.peachtree-city.org/1187/Shared-Use-Path-System",
+      "photo": "cart-bridge.jpg"
+    },
+    {
+      "name": "Lake McIntosh Park",
+      "url": "https://www.fayettecountyga.gov/departments/parks_recreation/lake_mcintosh_park.php",
+      "photo": "lake-mcintosh.jpg"
+    }
+  ],
+  "dining": [
+    {
+      "name": "Elliott’s Restaurant & Market",
+      "address": "266 S. Peachtree Parkway, Suite 100",
+      "url": "https://elliottsptc.com/",
+      "previewPhoto": {
+        "file": "/assets/peachtree-city/dining/elliotts.jpg",
+        "source": "https://elliottsptc.com/gallery/"
+      }
+    },
+    {
+      "name": "The BeiRut",
+      "address": "1025 N. Peachtree Parkway",
+      "url": "https://www.beirutptc.com/",
+      "previewPhoto": {
+        "file": "/assets/peachtree-city/dining/beirut.jpg",
+        "source": "https://www.beirutptc.com/gallery.html"
+      }
+    },
+    {
+      "name": "The Curious Pig",
+      "address": "114 Huddleston Road",
+      "url": "https://www.thecuriouspigptc.com/",
+      "previewPhoto": {
+        "file": "/assets/peachtree-city/dining/pig.jpg",
+        "source": "https://www.thecuriouspigptc.com/gallery"
+      }
+    },
+    {
+      "name": "Pascal’s Bistro",
+      "address": "217 Commerce Drive",
+      "url": "https://order.spoton.com/so-pascals-bistro-23924/peachtree-city-ga/682e06e18654f62404f9b85c"
+    },
+    {
+      "name": "Mellow Mushroom",
+      "address": "275 Highway 74 North",
+      "url": "https://www.mellowmushroom.com/locations/ga/peachtree-city/275-highway-74-n/",
+      "previewPhoto": {
+        "file": "/assets/peachtree-city/dining/mellow.jpg",
+        "source": "https://www.mellowmushroom.com/locations/ga/peachtree-city/275-highway-74-n/"
+      }
+    },
+    {
+      "name": "Curious Cantina",
+      "address": "1261 North Peachtree Parkway",
+      "url": "https://www.curiouscantina.com/",
+      "previewPhoto": {
+        "file": "/assets/peachtree-city/dining/cantina.jpg",
+        "source": "https://www.restaurantji.com/ga/peachtree-city/curious-cantina-/"
+      }
+    },
+    {
+      "name": "Ted’s Montana Grill",
+      "address": "314 City Circle, Suite 1320",
+      "url": "https://www.tedsmontanagrill.com/peachtreecity.html",
+      "previewPhoto": {
+        "file": "/assets/peachtree-city/dining/teds.jpg",
+        "source": "https://www.restaurantji.com/ga/peachtree-city/teds-montana-grill-/"
+      }
+    },
+    {
+      "name": "Asian Cook",
+      "address": "1200 Highway 74 South, Suites 16–17",
+      "url": "https://www.asiancookga.com/",
+      "previewPhoto": {
+        "file": "/assets/peachtree-city/dining/asian.webp",
+        "source": "https://kwicktable.com/venue/asian-cook-peachtree-city-ga/",
+        "credit": "Adam Walston via Google"
+      }
+    },
+    {
+      "name": "Blume Organics Café",
+      "address": "300 Willow Bend Road",
+      "url": "https://www.shopblumeorganics.com/pages/our-cafe",
+      "previewPhoto": {
+        "file": "/assets/peachtree-city/dining/blume.jpg",
+        "source": "https://www.shopblumeorganics.com/pages/our-cafe"
+      }
+    },
+    {
+      "name": "Line Creek Brewing",
+      "address": "150 Huddleston Road",
+      "url": "https://linecreekbrewing.com/peachtree-city/",
+      "previewPhoto": {
+        "file": "/assets/peachtree-city/dining/line-creek.jpg",
+        "source": "https://www.restaurantji.com/ga/peachtree-city/line-creek-brewing-co-/"
+      }
+    }
+  ],
+  "media": [
+    {
+      "file": "/assets/peachtree-city/greetings-postcard.webp",
+      "depicts": "Greetings from Peachtree City watercolor postcard",
+      "source": "User-supplied Watercolor greetings from Peachtree City.png",
+      "modifications": "Encoded as WebP at original dimensions"
+    },
+    {
+      "file": "/assets/peachtree-city/city-hall.jpg",
+      "author": "PTCdude",
+      "depicts": "A golf cart on the tree-lined path near Peachtree City Hall",
+      "source": "https://commons.wikimedia.org/wiki/File:City_Hall_Dogwoods_and_Golf_Cart.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized; CSS display crop"
+    },
+    {
+      "file": "/assets/peachtree-city/lake-peachtree.jpg",
+      "author": "PTCdude",
+      "depicts": "A bridge over Lake Peachtree",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Peachtree_Bridge.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized; CSS display crop"
+    },
+    {
+      "file": "/assets/peachtree-city/lake-mcintosh.jpg",
+      "author": "Wmwbva",
+      "depicts": "Lake McIntosh and its wooded shoreline",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_mcintosh_ptc.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "CSS display crop"
+    },
+    {
+      "file": "/assets/peachtree-city/cart-bridge.jpg",
+      "author": "Connor.carey",
+      "depicts": "A shared-use path crossing over Georgia State Route 54",
+      "source": "https://commons.wikimedia.org/wiki/File:Peachtree_City_Cart_Bridge.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized; CSS display crop"
+    }
+  ]
+}

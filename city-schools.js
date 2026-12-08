@@ -1,4 +1,4 @@
-import {mountSchoolSelect} from './boardui-filters.js?v=school-selects';
+import {mountSchoolSelect} from './boardui-filters.js?v=city-section-menu-1';
 import {mapLibraries} from './listing-map.js';
 import {showLoading} from './loading-logo.js?v=chevrons-1';
 export function initSchoolFinder(root,{endpoint='/api/schools/stockbridge',home=null}={}){
@@ -25,13 +25,15 @@ if(!root)return;
   try{const L=await mapLibraries();if(!map){map=L.map('school-map',{scrollWheelZoom:false}).setView(center,12);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',maxZoom:18}).addTo(map);markers=(home?L.layerGroup():schoolMarkers(L)).addTo(map);new ResizeObserver(()=>map.invalidateSize()).observe(document.getElementById('school-map'))}markers.clearLayers();const bounds=[];if(home){const popup=node('strong',home.fullAddress);L.marker(center,{title:'This home: '+home.fullAddress,zIndexOffset:1000,icon:L.divIcon({className:'school-home-pin',html:'⌂',iconSize:[38,38],iconAnchor:[19,19]})}).addTo(markers).bindPopup(popup);bounds.push(center)}visible.forEach((s,i)=>{if(s.lat===null||s.lon===null)return;const point=[s.lat,s.lon],popup=node('div'),url=safeURL(s.url),link=node(url?'a':'strong',s.name);if(url){link.href=url;link.target='_blank';link.rel='noopener noreferrer nofollow'}popup.append(link,node('p',publicDirectory?'Public school':s.type+' · Grades '+(s.grades||'not supplied')));L.marker(point,{title:s.name,icon:L.divIcon({className:'school-pin',html:String(i+1),iconSize:[30,30],iconAnchor:[15,15]})}).addTo(markers).bindPopup(popup);bounds.push(point)});if(bounds.length)map.fitBounds(bounds,{padding:[25,25],maxZoom:14,animate:false});else map.setView(center,12);map.invalidateSize()}
   catch{document.getElementById('school-map').textContent='The map could not load. Use the school list to explore nearby schools.'}
  }
- async function load(){if(loading)return;loading=true;retry.hidden=true;showLoading(status,'Loading nearby schools…');try{const response=await fetch(endpoint,{cache:'no-store',signal:AbortSignal.timeout(65000)});if(!response.ok)throw Error();const data=await response.json();if(!Array.isArray(data.schools))throw Error();publicDirectory=false;if(credit)credit.hidden=false;schools=data.schools;partial=data.partial;center=[data.center.lat,data.center.lon];filters.hidden=false;layout.hidden=false;await render()}catch{status.textContent='School information is temporarily unavailable. Please retry or visit GreatSchools.org.';retry.hidden=false;
-   if(['/api/schools/atlanta','/api/schools/stockbridge','/api/schools/fayetteville','/api/schools/mcdonough'].includes(endpoint)){
+ async function load(){if(loading)return;loading=true;retry.hidden=true;showLoading(status,'Loading nearby schools…');try{const response=await fetch(endpoint,{cache:'no-store',signal:AbortSignal.timeout(65000)});if(!response.ok)throw Error();const data=await response.json();if(!Array.isArray(data.schools))throw Error();publicDirectory=false;if(credit)credit.hidden=false;filters.querySelector('.school-board-field')?.removeAttribute('hidden');schools=data.schools;partial=data.partial;center=[data.center.lat,data.center.lon];filters.hidden=false;layout.hidden=false;await render()}catch{status.textContent='School information is temporarily unavailable. Please retry or visit GreatSchools.org.';retry.hidden=false;
+   if(['/api/schools/atlanta','/api/schools/stockbridge','/api/schools/fayetteville','/api/schools/mcdonough','/api/schools/peachtree-city'].includes(endpoint)){
     try{
      const directory=await fetch('/data/'+endpoint.split('/').pop()+'-public-schools.json');
      if(!directory.ok)throw Error();
      schools=await directory.json();publicDirectory=true;
-     type.value=level.value='all';filters.hidden=true;layout.hidden=false;
+     if(root.dataset.schoolLat&&root.dataset.schoolLon)center=[Number(root.dataset.schoolLat),Number(root.dataset.schoolLon)];
+     type.value=level.value='all';filters.hidden=!schools.some(s=>s.levels.length);layout.hidden=false;
+     filters.querySelector('.school-board-field')?.toggleAttribute('hidden',!filters.hidden);
      if(credit)credit.hidden=true;
      await render();retry.hidden=true;
     }catch{status.textContent='School information is temporarily unavailable. Please retry.'}

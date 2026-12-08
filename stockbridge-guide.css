@@ -258,3 +258,62 @@
 @media (min-width: 800px) {
   .prattville-page .school-toolbar { display:grid; grid-template-columns:minmax(0,1fr) minmax(17rem,24rem); }
 }
+
+/* Keep the city switcher, primary links and section picker on one row. */
+.stockbridge-page #stockbridge-guide-nav .city-guide-nav {
+  flex-wrap: nowrap;
+  gap: clamp(10px, 2vw, 24px);
+  padding-block: 12px;
+}
+
+.stockbridge-page #stockbridge-guide-nav :is(.city-guide-switch, .guide-section-switch) {
+  display: grid;
+  flex: 0 0 clamp(175px, 17vw, 220px);
+  grid-template-rows: 20px 44px;
+  gap: 4px;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.stockbridge-page #stockbridge-guide-nav :is(.city-guide-switch, .guide-section-switch) > span {
+  margin: 0;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.stockbridge-page #stockbridge-guide-nav .listing-board-trigger {
+  width: 100%;
+  height: 44px;
+  min-height: 44px;
+  padding-inline: 10px;
+  font-size: clamp(14px, 1.25vw, 17px);
+  border: 1px solid #8999ac;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.stockbridge-page #stockbridge-guide-nav .city-guide-links {
+  display: flex;
+  flex: 1;
+  flex-wrap: nowrap;
+  min-width: 0;
+  gap: clamp(12px, 1.65vw, 24px);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.stockbridge-page #stockbridge-guide-nav .city-guide-links > a {
+  flex: none;
+  font-size: clamp(15px, 1.3vw, 18px);
+}
+
+.stockbridge-page #stockbridge-guide-nav .city-guide-nav:has(.guide-section-switch) .city-guide-links > a:not([data-guide-shortcut]) {
+  display: none;
+}
+
+@media (max-width: 1100px) {
+  .stockbridge-page #stockbridge-guide-nav :is(.city-guide-switch, .guide-section-switch) { flex: 1 1 0; }
+  .stockbridge-page #stockbridge-guide-nav .city-guide-nav:has(.guide-section-switch) .city-guide-links { display: none; }
+}
