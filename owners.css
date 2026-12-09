@@ -182,10 +182,13 @@
 @media(min-width:951px){.owner-faq-answer{max-height:660px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}}
 
 /* Georgia owner service-area map */
-.owner-service-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:30px;align-items:start;margin-top:32px}
+#owner-markets{width:min(92%,1400px)}
+#owner-markets .owners-white{padding:clamp(18px,3vw,46px)}
+.owner-service-layout{margin-top:32px}
 .owner-service-map-shell{position:relative;min-width:0}
-.owner-service-map{height:620px;border-radius:20px;overflow:hidden;background:#edf0eb;border:1px solid #d7dfe5;z-index:0}
+.owner-service-map{height:100%;border-radius:20px;overflow:hidden;background:#edf0eb;border:1px solid #d7dfe5;z-index:0}
 .owner-service-map>p,.owner-service-map>button{margin:28px}
+.owner-map-reset:focus-visible{outline:3px solid #2b5d9b;outline-offset:3px}
 .owner-map-reset{position:absolute;right:14px;top:14px;z-index:401;border:1px solid #c4ceda;background:#fff;color:#152c4f;border-radius:24px;padding:11px 16px;font-size:16px;font-weight:800;box-shadow:0 2px 8px #152c4f20;cursor:pointer}
 .owner-market-pin{background:none;border:0;display:flex;align-items:center;justify-content:center}
 .owner-market-pin>span{display:block;white-space:nowrap;padding:8px 14px;background:#152c4f;color:white;border:2px solid white;border-radius:24px;font:800 16px/1.2 'Nunito',sans-serif;box-shadow:0 3px 9px #152c4f40}
@@ -195,23 +198,10 @@
 .owner-service-map .leaflet-popup-content a{display:block;margin-top:8px;color:#152c4f;text-decoration:underline}
 .owners-page main .owner-service-directory h3{margin:0 0 8px;font-size:28px}
 .owners-page main .owner-service-directory>p{font-size:17px;line-height:1.5;margin:0 0 20px}
-.owner-service-cities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-.owner-service-cities button{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:46px;text-align:left;padding:10px 12px;border:1px solid #d7dfe5;border-radius:10px;background:#fff;color:#152c4f;font-size:16px;font-weight:800;cursor:pointer}
-.owner-service-cities button:hover,.owner-service-cities button[aria-pressed=true]{background:#152c4f;color:#fff;border-color:#152c4f}
-.owner-service-cities button:focus-visible,.owner-map-reset:focus-visible{outline:3px solid #2b5d9b;outline-offset:3px}
 .owner-service-selection{margin-top:22px;border-top:1px solid #d7dfe5;padding-top:18px}
 .owners-page main .owner-service-selection p{font-size:17px;line-height:1.6;margin:0}
 .owner-service-selection h4{margin:0 0 10px;font-size:22px}
 .owner-service-selection a{font-size:17px}
 .owners-page main .owner-map-note,.owners-page main .owner-map-source{font-size:16px;line-height:1.5;margin:20px 0}
 .owner-map-source a{text-decoration:underline;text-underline-offset:4px}
-@media(max-width:1050px){.owner-service-layout{grid-template-columns:1fr}.owner-service-map{height:480px}.owner-service-cities{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:650px){.owner-service-map{height:400px}.owner-service-cities{grid-template-columns:repeat(2,minmax(0,1fr))}.owner-service-layout{gap:24px}.owner-map-reset{font-size:14px;padding:9px 12px}.owner-service-cities button{font-size:16px;padding:10px 8px}.owner-market-pin>span{font-size:15px}.owner-service-map .leaflet-control-attribution{font-size:10px}}
-
-.owner-service-cities{align-self:stretch;grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(0,1fr));gap:12px}
-.owner-service-cities button{position:relative;isolation:isolate;overflow:hidden;align-items:flex-end;padding:18px 22px;border:0;border-radius:16px;color:#fff;font-size:22px;text-shadow:0 1px 4px #000}
-.owner-service-cities button img,.owner-service-cities button::before{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover}
-.owner-service-cities button::before{content:"";z-index:-1;background:linear-gradient(0deg,rgba(10,25,45,.88),rgba(10,25,45,.04) 90%)}
-.owner-service-cities button:is(:hover,[aria-pressed=true])::before{box-shadow:inset 0 0 0 4px #2b5d9b;border-radius:inherit}
-@media(max-width:1050px){.owner-service-cities{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}.owner-service-cities button{min-height:140px}}
-@media(max-width:520px){.owner-service-cities{grid-template-columns:1fr}.owner-service-cities button{min-height:125px}}
+@media(max-width:650px){.owner-map-reset{font-size:14px;padding:9px 12px}.owner-market-pin>span{font-size:15px}.owner-service-map .leaflet-control-attribution{font-size:10px}}

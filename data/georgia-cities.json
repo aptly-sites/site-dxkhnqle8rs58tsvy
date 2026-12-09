@@ -1,5 +1,20 @@
 [
   {
+    "slug": "peachtree-city",
+    "name": "Peachtree City",
+    "county": "Fayette County",
+    "lat": 33.391887,
+    "lng": -84.570656,
+    "route": "/peachtree-city-property-management/",
+    "coordinateSource": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_gaz_place_13.txt",
+    "sources": [
+      "https://www.peachtree-city.org/1187/Shared-Use-Path-System",
+      "https://peachtree-city.org/1329/Drake-Field",
+      "https://www.fcboe.org/schools/school-boundary-maps"
+    ],
+    "reviewed": "2026-12-08"
+  },
+  {
     "slug": "stockbridge",
     "name": "Stockbridge",
     "county": "Henry County",

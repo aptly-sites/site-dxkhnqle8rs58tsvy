@@ -73,3 +73,18 @@ body.team-profile-open{overflow:hidden}
   .team-dialog[open] .team-profile-photo{display:block;height:100%;border-radius:0}
   .team-dialog[open] .team-profile-copy{overflow-y:auto;overscroll-behavior:contain}
 }
+
+.team-contact {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ min-height: 44px;
+ margin: 6px 12px 0;
+ color: #82402a;
+ font-weight: 800;
+}
+.team-contact a { text-decoration: underline; text-underline-offset: 3px; }
+details.team-contact { display: block; }
+.team-contact summary { min-height: 44px; align-content: center; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.team-contact-markets { display: flex; flex-wrap: wrap; gap: 6px 16px; padding-bottom: 10px; }
+.team-contact :is(a, summary):focus-visible { outline: 2px solid #2b5d9b; outline-offset: 3px; }

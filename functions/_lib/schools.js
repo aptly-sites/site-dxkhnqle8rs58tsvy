@@ -7,6 +7,7 @@ export const CITY_CENTERS = {
   prattville: { lat: 32.464, lon: -86.46 },
   montgomery: { lat: 32.377, lon: -86.3 },
   fayetteville: { lat: 33.4487, lon: -84.4549 },
+  'peachtree-city': { lat: 33.391887, lon: -84.570656 },
   mcdonough: { lat: 33.4481, lon: -84.1472 },
   atlanta: { lat: 33.749, lon: -84.388 },
 };

@@ -33,6 +33,13 @@
       "route": "/fayetteville-property-management/"
     },
     {
+      "name": "Peachtree City",
+      "slug": "peachtree-city",
+      "lat": 33.391887,
+      "lng": -84.570656,
+      "route": "/peachtree-city-property-management/"
+    },
+    {
       "name": "Lithonia",
       "slug": "lithonia",
       "lat": 33.712954,

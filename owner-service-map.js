@@ -38,7 +38,7 @@ if(container){
  for(const button of buttons)button.addEventListener('click',async()=>{
   const context=await initialize();
   if(context){const market=context.markets.find(m=>m.slug===button.dataset.serviceMarket);if(!market)return;describe(market);const marker=context.markers.get(market.slug);context.group.zoomToShowLayer(marker,()=>marker.openPopup());}
-  else{const market={name:button.querySelector('.city-name').textContent,slug:button.dataset.serviceMarket};describe(market);}
+  else{const market={name:button.querySelector('.city-name').textContent,slug:button.dataset.serviceMarket,route:button.dataset.serviceRoute};describe(market);}
  });
  if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting)){observer.disconnect();initialize()}},{rootMargin:'250px'});observer.observe(container)}else initialize();
 }

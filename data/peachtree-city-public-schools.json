@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Huddleston Elementary School",
+    "lat": 33.3862,
+    "lon": -84.5696,
+    "address": "200 McIntosh Trl, Peachtree City, GA 30269",
+    "type": "public",
+    "levels": [
+      "e"
+    ],
+    "distance": 0.4,
+    "ncesId": "130213000920"
+  },
+  {
+    "name": "Peachtree City Elementary School",
+    "lat": 33.4084,
+    "lon": -84.5922,
+    "address": "201 Wisdom Rd, Peachtree City, GA 30269",
+    "type": "public",
+    "levels": [
+      "e"
+    ],
+    "distance": 1.7,
+    "ncesId": "130213000923"
+  },
+  {
+    "name": "Oak Grove Elementary School",
+    "lat": 33.379931,
+    "lon": -84.543958,
+    "address": "200 Log House Rd., Peachtree City, GA 30269",
+    "type": "public",
+    "levels": [
+      "e"
+    ],
+    "distance": 1.7,
+    "ncesId": "130213001955"
+  },
+  {
+    "name": "McIntosh High School",
+    "lat": 33.4167,
+    "lon": -84.5629,
+    "address": "201 Walt Banks Rd, Peachtree City, GA 30269",
+    "type": "public",
+    "levels": [
+      "h"
+    ],
+    "distance": 1.8,
+    "ncesId": "130213001892"
+  },
+  {
+    "name": "J.C. Booth Middle School",
+    "lat": 33.41546,
+    "lon": -84.551644,
+    "address": "250 Stagecoach Road, Peachtree City, GA 30269",
+    "type": "public",
+    "levels": [
+      "m"
+    ],
+    "distance": 2.0,
+    "ncesId": "130213000925"
+  },
+  {
+    "name": "Braelinn Elementary School",
+    "lat": 33.3702,
+    "lon": -84.5367,
+    "address": "975 Robinson Rd, Peachtree City, GA 30269",
+    "type": "public",
+    "levels": [
+      "e"
+    ],
+    "distance": 2.5,
+    "ncesId": "130213002115"
+  },
+  {
+    "name": "Kedron Elementary School",
+    "lat": 33.4301,
+    "lon": -84.5984,
+    "address": "200 Kedron Dr, Peachtree City, GA 30269",
+    "type": "public",
+    "levels": [
+      "e"
+    ],
+    "distance": 3.1,
+    "ncesId": "130213001174"
+  },
+  {
+    "name": "Crabapple Lane Elementary School",
+    "lat": 33.440211,
+    "lon": -84.594614,
+    "address": "450 Crabapple Ln, Peachtree City, GA 30269",
+    "type": "public",
+    "levels": [
+      "e"
+    ],
+    "distance": 3.6,
+    "ncesId": "130213002876"
+  },
+  {
+    "name": "Peeples Elementary School",
+    "lat": 33.342429,
+    "lon": -84.522925,
+    "address": "153 Panther Path, Fayetteville, GA 30215",
+    "type": "public",
+    "levels": [
+      "e"
+    ],
+    "distance": 4.4,
+    "ncesId": "130213002258"
+  },
+  {
+    "name": "Rising Starr Middle School",
+    "lat": 33.3421,
+    "lon": -84.5195,
+    "address": "183 Panther Path, Fayetteville, GA 30215",
+    "type": "public",
+    "levels": [
+      "m"
+    ],
+    "distance": 4.5,
+    "ncesId": "130213002166"
+  },
+  {
+    "name": "Starrs Mill High School",
+    "lat": 33.3421,
+    "lon": -84.5176,
+    "address": "193 Panther Path, Fayetteville, GA 30215",
+    "type": "public",
+    "levels": [
+      "h"
+    ],
+    "distance": 4.6,
+    "ncesId": "130213002165"
+  },
+  {
+    "name": "Cleveland Elementary School",
+    "lat": 33.444,
+    "lon": -84.5128,
+    "address": "190 Lester Rd, Fayetteville, GA 30215",
+    "type": "public",
+    "levels": [
+      "e"
+    ],
+    "distance": 4.9,
+    "ncesId": "130213002554"
+  },
+  {
+    "name": "Willis Road Elementary",
+    "lat": 33.3621,
+    "lon": -84.648,
+    "address": "430 Willis Rd, Sharpsburg, GA 30277",
+    "type": "public",
+    "levels": [
+      "e"
+    ],
+    "distance": 4.9,
+    "ncesId": "130150002531"
+  },
+  {
+    "name": "Bennett's Mill Middle School",
+    "lat": 33.443,
+    "lon": -84.511,
+    "address": "210 Lester Rd, Fayetteville, GA 30215",
+    "type": "public",
+    "levels": [
+      "m"
+    ],
+    "distance": 4.9,
+    "ncesId": "130213003638"
+  }
+]

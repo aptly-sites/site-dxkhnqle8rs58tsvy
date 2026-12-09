@@ -14,7 +14,6 @@
 .al-featured a:hover h3 { text-decoration: underline; }
 .al-status:empty { display: none; }
 #alabama-communities .community-pin a { background: #265c9e; color: white; }
-#alabama-communities .community-map { height: clamp(320px, 48vh, 520px); margin-top: 1.5rem; }
 
 #next-chapter.market-audience-section .audience-heading { font-size: clamp(2.25rem, 4vw, 3rem); }
 #next-chapter.market-audience-section .audience-copy .eyebrow { font-size: 1rem; line-height: 1.5; letter-spacing: .075em; }

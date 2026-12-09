@@ -14,6 +14,7 @@
 .resident-guide{margin:48px 0}.resident-guide ul{padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:32px}.resident-guide li a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #ccd2da;text-decoration:none}.resident-guide li span{white-space:nowrap;color:#485b70}
 @media(max-width:700px){.resident-feature,.resident-guide ul{grid-template-columns:1fr}.resident-feature img{height:auto;max-height:430px}.resident-tabs a{padding:10px 12px}}
 
+#existing{scroll-margin-top:120px}
 #existing .resident-feature{background:transparent;border:0;border-radius:0;overflow:visible;align-items:center;gap:clamp(24px,6vw,90px)}
 #existing .resident-feature img{height:auto;border-radius:20px;max-height:none}
 #existing .resident-feature>div{padding:0;max-width:58ch}
@@ -40,6 +41,22 @@
 @media(max-width:700px){.resident-tabs,.handbook-card{grid-template-columns:1fr}.resident-tabs{gap:10px}.resident-tabs a{padding:18px 58px 18px 20px}}
 .resident-wrap .eyebrow{font-size:clamp(16px,1.3vw,20px);line-height:1.4}
 .resident-hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:20px 0}
+.resident-primary-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.05fr) minmax(0, .8fr);
+  align-items: stretch;
+  gap: clamp(4px, 1vw, 12px);
+  max-width: 28rem;
+}
+.resident-primary-actions .resident-button {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 8px 4px;
+  font-size: clamp(.8125rem, 1.65vw, 1rem);
+  line-height: 1.2;
+  text-align: center;
+}
 .handbook-illustration{
  display:block;width:100%;height:auto;margin-top:18px;
  --edge-fade:radial-gradient(ellipse 50% 50% at center,
@@ -179,3 +196,37 @@
 #existing .resident-feature img,
 #existing ~ #future .future-feature img {aspect-ratio: 4 / 5; object-fit: cover}
 #existing ~ #future .future-feature {gap: clamp(24px, 6vw, 90px)}
+
+#handbook .resident-hero-actions { margin: 20px 0 32px; }
+#existing .handbook-version { font-size: .9rem; font-weight: 800; margin-bottom: 8px; }
+#existing .handbook-download, #benefits-dialog .handbook-download {
+  background: var(--ink);
+  color: #fff;
+  font-weight: 800;
+}
+#existing :is(.handbook-card, .resident-handbook-faq) { scroll-margin-top: 120px; }
+
+.resident-handbook-faq { margin-top: clamp(48px, 7vw, 96px); }
+.handbook-faq-group { margin: 30px 0 40px; }
+.handbook-faq-group h3 { margin: 0 0 12px; font-size: clamp(22px, 3vw, 29px); }
+.handbook-faq-group details {
+  margin-bottom: 8px;
+  background: #fff;
+  border: 1px solid #d7dfe6;
+  border-radius: 14px;
+}
+.handbook-faq-group summary {
+  min-height: 48px;
+  padding: 14px 18px;
+  color: var(--ink);
+  font-weight: 800;
+  cursor: pointer;
+}
+.handbook-faq-group summary:focus-visible {
+  outline: 2px solid #2b5d9b;
+  outline-offset: 2px;
+  border-radius: 14px;
+}
+.handbook-faq-group details > div { padding: 0 18px 16px; }
+.handbook-faq-group p { margin: 0; line-height: 1.65; }
+.handbook-faq-group a, #existing .handbook-copy p a { text-decoration: underline; text-underline-offset: 3px; }
