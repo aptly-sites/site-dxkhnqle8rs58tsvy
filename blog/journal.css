@@ -123,9 +123,9 @@ html:has(.journal-page) { scroll-padding-top: 5.5rem; }
 .journal-page .journal-toolbar {
   margin-top: 1.05rem;
   padding: .7rem;
-  border: 1px solid var(--border-primary);
+  border: 1px solid transparent;
   border-radius: .875rem;
-  background: var(--background-secondary-default);
+  background: transparent;
 }
 
 /* BoardUI Search Field pill and Tag Group selected/neutral treatments. */
@@ -138,7 +138,7 @@ html:has(.journal-page) { scroll-padding-top: 5.5rem; }
   padding-inline: .8rem .2rem;
   border: 1px solid var(--border-button-default);
   border-radius: 100px;
-  background: var(--background-tertiary-default);
+  background: transparent;
 }
 
 .journal-page .search:hover { border-color: var(--border-button-hover); }
@@ -173,7 +173,7 @@ html:has(.journal-page) { scroll-padding-top: 5.5rem; }
   cursor: pointer;
 }
 
-.journal-page .search-clear:hover { background: var(--background-tertiary-hover); }
+.journal-page .search-clear:hover { color: var(--background-brand-hover); text-decoration: underline; }
 
 .journal-page .journal-filters { display: flex; flex-wrap: wrap; gap: .4rem; }
 .journal-page .journal-filters button {
