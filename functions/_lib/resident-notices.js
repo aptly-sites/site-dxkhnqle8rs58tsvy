@@ -1,5 +1,6 @@
 // Port of server/resident_notices.py: Georgia resident notices routed to an Aptly board.
 import { aptly, need } from './aptly.js';
+import { readSmsOptIn, smsConsentNote } from './sms-consent.js';
 import { EMAIL, UserError, canonicalUuid, length } from './http.js';
 
 export const NOTICE_TYPES = {
@@ -57,6 +58,7 @@ export function validate(raw) {
     throw new UserError('Early termination requires a move-out date before lease expiration.');
   }
   if (kind === 'early-termination' && !['Yes', 'No', 'Unsure'].includes(values.lockbox)) throw new UserError('Select a lockbox option.');
+  values.smsOptIn = readSmsOptIn(raw.smsOptIn, values.phone);
   if (raw.ack !== 'on') throw new UserError('Review the acknowledgement.');
   return values;
 }
@@ -69,7 +71,8 @@ export function payload(values, fields) {
     residentName: values.name, residentEmail: values.email,
     rentalAddress: { formattedAddress: values.address },
     ack: true,
-    ackText: 'I have reviewed my signed lease and confirm the information in this request.',
+    ackText: 'I have reviewed my signed lease and confirm the information in this request.' +
+      '\nSMS consent for the supplied phone: ' + smsConsentNote(values.smsOptIn),
     receivedAt: new Date().toISOString(),
     sourcePath: `/markets/georgia/residents/notice/${kind}/`,
   };

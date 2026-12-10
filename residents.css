@@ -230,3 +230,32 @@
 .handbook-faq-group details > div { padding: 0 18px 16px; }
 .handbook-faq-group p { margin: 0; line-height: 1.65; }
 .handbook-faq-group a, #existing .handbook-copy p a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Shared resident-team contacts in place of individual staff portraits. */
+#existing .resident-feature-with-team,
+#future .resident-feature-with-team {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: start;
+}
+.resident-team-card {
+  background: #edf5fb;
+  border: 1px solid #c9dce9;
+  border-radius: 20px;
+  padding: clamp(20px, 3vw, 36px);
+}
+.resident-team-card h3 {
+  margin: 0 0 12px;
+  font: 500 clamp(26px, 3vw, 36px)/1.15 Georgia, serif;
+}
+.resident-team-card > p.eyebrow { margin: 0 0 10px; }
+.resident-team-card .resident-team-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+.resident-team-phone { color: var(--ink); font-weight: 700; }
+@media (max-width: 700px) {
+  #existing .resident-feature-with-team,
+  #future .resident-feature-with-team { grid-template-columns: minmax(0, 1fr); }
+}

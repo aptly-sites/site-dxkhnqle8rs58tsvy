@@ -1,5 +1,6 @@
 // Port of server/owner_leads.py: validate an owner inquiry, map it onto the Aptly board, submit it.
 import { aptly, need } from './aptly.js';
+import { readSmsOptIn, smsConsentNote } from './sms-consent.js';
 import { EMAIL, UserError, escapeHtml, length } from './http.js';
 
 const PROPERTY_TYPES = new Set(['Single Family Home', 'Condo', 'Townhouse', 'Apartment or Studio', 'Duplex', 'Triplex', 'Building Complex', 'Other']);
@@ -40,6 +41,8 @@ export function validate(raw) {
     if (!BATHROOMS.has(lead.bathrooms)) throw new UserError('Please choose the bathroom count.');
   }
   if (lead.phone && !/^[+()\d\s.\-]{7,30}$/.test(lead.phone)) throw new UserError('Please check your phone number.');
+
+  lead.smsOptIn = readSmsOptIn(raw.smsOptIn, lead.phone);
 
   let parsed;
   try {
@@ -119,6 +122,7 @@ export function payload(lead, config, contactId) {
     Bathrooms: lead.bathrooms || 'Not supplied', 'Owner goal': lead.goal || 'Not supplied',
     Message: lead.message || 'None', Source: 'Website', 'Form source': lead.formSource,
     Calculator: lead.calculatorType || 'Not included', 'Owner-supplied scenario': lead.calculatorSummary || 'Not included',
+    'SMS consent for the supplied phone': smsConsentNote(lead.smsOptIn),
     'Page title': lead.pageTitle, 'Page URL': lead.pageUrl, 'Submission ID': lead.requestId,
   };
   const result = {
