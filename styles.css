@@ -375,6 +375,18 @@ html:is([data-display-mode="high"],[data-display-mode="light"]) a { color:var(--
 :is(.landing-home, .market-home) .hero h1 { margin: 0 0 24px; }
 .market-home .hero-copy > .eyebrow { margin: 0 0 16px; color: var(--brand-blue-ink); }
 .landing-hero-logo { display: block; width: clamp(260px, 42vw, 550px); max-width: 100%; height: auto; }
+
+@media screen and (forced-colors: none) {
+ @supports (mask-image: url("/assets/logo-horizontal.png")) {
+  .hero h1:has(> .landing-hero-logo) {
+   width: fit-content;
+   background-color: var(--ink);
+   mask: url("/assets/logo-horizontal.png") center / contain no-repeat;
+  }
+  .hero h1 > .landing-hero-logo { opacity: 0; }
+ }
+}
+
 :is(.landing-home, .market-home) .hero-copy .intro > strong { color: var(--brand-blue-ink); }
 :is(.landing-home, .market-home) .hero-copy .intro > * { white-space: normal; }
 :is(.landing-home, .market-home) .next-chapter {
